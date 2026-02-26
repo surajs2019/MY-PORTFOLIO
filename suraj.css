@@ -175,6 +175,7 @@ body {
 }
 
 .btn:hover {
+  color: #ffe602;
   background: #00bcd4;
   box-shadow: 0 0 15px #00e5ff;
   transform: translateY(-3px);
@@ -234,7 +235,7 @@ a:hover {
   display: flex;
 }
 .jj > div> img {
-  border: 2px solid rgb(255, 196, 0);
+  border: 2px solid rgb(0, 195, 255);
   border-radius: 100px;
   background-color: rgb(255, 0, 0);
   width: 150px;
@@ -323,11 +324,10 @@ a:hover {
   text-decoration: none;
   margin: 20px;
   text-transform: uppercase;
-    
-  
 }
 
 .text-about >a:hover {
+  color: #ffd000;
   background: #00bcd4;
   box-shadow: 0 0 15px #00e5ff;
   transform: translateY(-3px);
@@ -337,7 +337,7 @@ a:hover {
  background: #0f172a;
 }
 .resume > div > h1 {
-  font-size: 40px;
+  font-size: 30px;
   text-align: center;
   margin: 0px;
   text-transform: uppercase;
